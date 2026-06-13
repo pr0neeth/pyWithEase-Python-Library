@@ -1,0 +1,15 @@
+Metadata-Version: 2.4
+Name: pyWithEase
+Version: 0.1.0
+Summary: My Python Library
+Author: Praneeth
+License-Expression: MIT
+Classifier: Programming Language :: Python :: 3
+Classifier: Operating System :: OS Independent
+Requires-Python: >=3.7
+Description-Content-Type: text/markdown
+
+This is a Python Library made for beginners. They can understand how a Python Library works and how to use it.
+You can use basic Functions like add, subtract, muiltiply and divide.
+
+Geometric Functions can also be used.

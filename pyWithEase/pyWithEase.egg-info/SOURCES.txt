@@ -1,0 +1,11 @@
+MANIFEST.in
+README.md
+pyproject.toml
+pyWithEase/Calculations.py
+pyWithEase/Geomertry.py
+pyWithEase/Quiz.py
+pyWithEase/__init__.py
+pyWithEase.egg-info/PKG-INFO
+pyWithEase.egg-info/SOURCES.txt
+pyWithEase.egg-info/dependency_links.txt
+pyWithEase.egg-info/top_level.txt
